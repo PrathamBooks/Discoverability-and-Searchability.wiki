@@ -6,14 +6,16 @@
 
    <url>
       <loc>https://storyweaver.org.in/</loc>
-      <changefreq>daily</changefreq>
+      <changefreq>Monthly</changefreq>
+      <lastmod>2018-01-01</lastmod>
       <priority>0.8</priority>
    </url> 
+
      <url>
       <loc>https://storyweaver.org.in/stories</loc>
-      <changefreq>daily</changefreq>
+      <changefreq>Monthly</changefreq>
+      <lastmod>2018-01-01</lastmod>
       <priority>0.8</priority>
-
    </url>
 
    <url>
@@ -41,7 +43,8 @@
    <url>
 
      <loc>https://storyweaver.org.in/lists</loc>
-     <changefreq>daily</changefreq>
+     <changefreq>weekly</changefreq>
+      <lastmod>2018-01-01</lastmod>
      <priority>0.8</priority>
 
    </url>       
@@ -49,7 +52,8 @@
    <url>
 
      <loc>https://storyweaver.org.in/lists/22096-inspiring-behaviour</loc>
-     <changefreq>daily</changefreq>
+     <changefreq>monthly</changefreq>
+     <lastmod>2018-01-01</lastmod>
      <priority>0.8</priority>
 
    </url>       
@@ -57,7 +61,8 @@
    <url>
 
      <loc>https://storyweaver.org.in/lists/22096-inspiring-behaviour</loc>
-     <changefreq>daily</changefreq>
+     <changefreq>monthly</changefreq>
+     <lastmod>2018-01-01</lastmod>
      <priority>0.8</priority>
 
    </url>       
